@@ -55,9 +55,33 @@
 		E4481C012E6B749100AB9C71 /* When's Lunch? Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "When's Lunch? Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E4481C202E6C746D00AB9C71 /* Exceptions for "When's Lunch? Watch App" folder in "When's Lunch? Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				BezelBake.swift,
+			);
+			target = E4481BE72E6B748F00AB9C71 /* When's Lunch? Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		E4481C212E6C746D00AB9C71 /* Exceptions for "When's Lunch? Watch App" folder in "Copy Bundle Resources" phase from "When's Lunch? Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = E4481BE62E6B748F00AB9C71 /* Resources */;
+			membershipExceptions = (
+				BezelBake.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E4481BEC2E6B748F00AB9C71 /* When's Lunch? Watch App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E4481C202E6C746D00AB9C71 /* Exceptions for "When's Lunch? Watch App" folder in "When's Lunch? Watch App" target */,
+				E4481C212E6C746D00AB9C71 /* Exceptions for "When's Lunch? Watch App" folder in "Copy Bundle Resources" phase from "When's Lunch? Watch App" target */,
+			);
 			path = "When's Lunch? Watch App";
 			sourceTree = "<group>";
 		};
